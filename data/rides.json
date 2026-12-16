@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:35:00+09:00",
+  "updatedAt": "2026-12-16T07:35:00+09:00",
   "rides": [
     {
       "date": "2026-06-21",
@@ -1246,6 +1246,13 @@
       "maxSpeedKmh": 22.1,
       "avgSpeedKmh": 13.9,
       "elapsedSeconds": 420
+    },
+    {
+      "date": "2026-12-16",
+      "distanceKm": 1.45,
+      "maxSpeedKmh": 23.3,
+      "avgSpeedKmh": 16.8,
+      "elapsedSeconds": 330
     }
   ]
 }
